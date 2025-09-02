@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css" />
+  <title>Document</title>
+
+</head>
+<body>
+    <h1>Galeria de Imagens </h1>
+    <p>Clique em uma miniatura para exibir a imagem ou use os botões para navegar.</p>
+  
+    <div class="viewer">
+      <button class="nav prev" onclick="mudar(-1)">&#10094;</button>
+      <img id="slide" src="imagens/p1.jpg" alt="Paisagem 1">
+      <button class="nav next" onclick="mudar(1)">&#10095;</button>
+    </div>
+  
+    <div class="thumbs">
+      <img class="thumb" src="https://www.comidaereceitas.com.br/wp-content/uploads/2016/04/Feijoada-deliciosa.jpg" alt="Paisagem 1" onclick="mostrar(0)">
+      <img class="thumb" src="https://receitasbaratas.com.br/wp-content/uploads/2024/10/Pao-Doce-Caseiro-1170x780.jpg" alt="Paisagem 2" onclick="mostrar(1)">
+      <img class="thumb" src="https://www.receitasnestle.com.br/sites/default/files/srh_recipes/b3bf4ba02639811942445a8f510c03d1.jpg" alt="Paisagem 3" onclick="mostrar(2)">
+      <img class="thumb" src="https://i.ytimg.com/vi/bKyGNNS5r7w/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDCd6j9FUlK2G2GyNgsnlcWQ2Ctow" alt="Paisagem 4" onclick="mostrar(3)">
+      <img class="thumb" src="https://lechef.com.br/wp-content/uploads/2014/12/paca-assada.jpg" alt="Paisagem 5" onclick="mostrar(4)">
+    </div>
+  
+    <script src="script.js"></script>
+  </body>
+  </html>
